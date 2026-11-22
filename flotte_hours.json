@@ -1,5 +1,10 @@
 [
  {
+  "slug": "nabu-blumberger-muehle",
+  "title": "NABU Blumberger Mühle",
+  "hours_text": "Mo-So 9-16h"
+ },
+ {
   "slug": "haus-der-begegnung-wolletz",
   "title": "Haus der Begegnung Wolletz",
   "hours_text": "Ausleihe nur nach telefonischer Rücksprache!! Mo + Mi nachmittags, Di + Fr vormittags"
@@ -487,7 +492,7 @@
  {
   "slug": "benn-marzahn-sued",
   "title": "BENN Marzahn-Süd",
-  "hours_text": "Mo 11:00-15:00, Di 14:00-18:00, Mi 11:00-15:00, Do 10:00-14:00, Fr 11:00-14:00, außer an gesetzl. Feiertagen"
+  "hours_text": "Mo 11:00-15:00, Di 14:00-18:00, Mi 11:00-15:00, Do 10:00-14:00, außer an gesetzl. Feiertagen"
  },
  {
   "slug": "wohnstaette-2-lebenshilfe-berlin",
