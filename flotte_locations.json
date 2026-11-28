@@ -13534,62 +13534,6 @@
     ]
   },
   {
-    "location_name": "fLotte Berlin e.V.",
-    "lat": 52.4923704,
-    "lon": 13.3781444,
-    "street": "Yorckstraße 25",
-    "zip": "10965",
-    "city": "Berlin-Kreuzberg",
-    "closed_days": false,
-    "district": [
-      "Friedrichshain-Kreuzberg"
-    ],
-    "region": [
-      "Zentrum"
-    ],
-    "items": [
-      {
-        "id": 41728,
-        "name": "Rückenwind",
-        "short_desc": "eBullitt ohne Kinderbank",
-        "link": "https://flotte-berlin.de/cb_item/rueckenwind/",
-        "thumbnail": "https://flotte-berlin.de/wp-content/uploads/2022/08/Rueckenwind-150x150.jpg",
-        "status": "publish",
-        "type": [
-          "Cargo Bike"
-        ],
-        "drive": [
-          "E-Rad"
-        ],
-        "features": [],
-        "project": [
-          "fLotte Kiezlastenrad"
-        ],
-        "district": [
-          "Friedrichshain-Kreuzberg"
-        ],
-        "region": [
-          "Zentrum"
-        ],
-        "timeframes": [
-          {
-            "date_start": "2026-02-01",
-            "date_end": "2099-12-31"
-          }
-        ],
-        "unknown_terms": [
-          25,
-          291,
-          135,
-          171,
-          152,
-          27,
-          240
-        ]
-      }
-    ]
-  },
-  {
     "location_name": "Quartiersmanagement Badstraße",
     "lat": 52.5525108,
     "lon": 13.3880887,
@@ -14897,11 +14841,11 @@
     ],
     "items": [
       {
-        "id": 41924,
-        "name": "Wilma",
-        "short_desc": "2rädriges DOUZE G4 V2 Urban mit Deckel (ohne Kinderbank)",
-        "link": "https://flotte-berlin.de/cb_item/wilma/",
-        "thumbnail": "https://flotte-berlin.de/wp-content/uploads/2019/07/Wilma-1-150x150.jpg",
+        "id": 41728,
+        "name": "Wilma II",
+        "short_desc": "eBullitt ohne Kinderbank",
+        "link": "https://flotte-berlin.de/cb_item/wilma-ii/",
+        "thumbnail": "https://flotte-berlin.de/wp-content/uploads/2022/08/Rueckenwind-150x150.jpg",
         "status": "publish",
         "type": [
           "Cargo Bike"
@@ -14909,9 +14853,7 @@
         "drive": [
           "E-Rad"
         ],
-        "features": [
-          "Deckel"
-        ],
+        "features": [],
         "project": [
           "fLotte Kiezlastenrad"
         ],
@@ -14923,17 +14865,16 @@
         ],
         "timeframes": [
           {
-            "date_start": "2026-10-01",
+            "date_start": "2026-11-01",
             "date_end": "2099-12-31"
           }
         ],
         "unknown_terms": [
+          291,
           135,
           171,
           132,
           27,
-          73,
-          204,
           240
         ]
       }
