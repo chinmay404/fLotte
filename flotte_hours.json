@@ -2,7 +2,7 @@
  {
   "slug": "nabu-blumberger-muehle",
   "title": "NABU Blumberger Mühle",
-  "hours_text": "Mo-So 9-16h"
+  "hours_text": "Mo-So 9-16h in der Sommerzeit (April bis Okotber) bis 18h"
  },
  {
   "slug": "haus-der-begegnung-wolletz",
@@ -117,7 +117,7 @@
  {
   "slug": "flotte-berlin-e-v",
   "title": "fLotte Berlin e.V.",
-  "hours_text": "Mo 10:00-13:00, Mi + Do 10:30-15:30, außer an gesetzl. Feiertagen Abholung/Rückgabe nur nach vorheriger Absprache per E-Mail, da das Büro nicht dauerhaft besetzt ist. Treppe/Fahrstuhl hoch ins Erdgeschoss (ADFC), Tür direkt gegenüber"
+  "hours_text": null
  },
  {
   "slug": "refugium-paul-gerhardt-stift",
@@ -277,6 +277,11 @@
  {
   "slug": "bahnhofstrasse",
   "title": "Bahnhofstraße",
+  "hours_text": null
+ },
+ {
+  "slug": "gemeinde-michendorf",
+  "title": "Gemeinde Michendorf",
   "hours_text": null
  },
  {
@@ -762,7 +767,7 @@
  {
   "slug": "schlosspark-oranienburg",
   "title": "Schlosspark Oranienburg",
-  "hours_text": "Sommer (ab April): Mo - Fr 10:00-16:30 Uhr, außer an gesetzl. Feiertagen Winter: (ab November) Mo - Fr 10:00-15:00 Uhr, außer an gesetzl. Feiertagen"
+  "hours_text": "Sommer (ab April): Mo - Fr 10:00-16:30 Uhr, außer an gesetzl. Feiertagen Winter: (ab November) Mo - Fr 10:00-15:30 Uhr, außer an gesetzl. Feiertagen"
  },
  {
   "slug": "dorfverein-niederfinow",
@@ -1032,7 +1037,7 @@
  {
   "slug": "kinder-und-jugendtreff-fairness",
   "title": "Kinder- und Jugendtreff Fairness",
-  "hours_text": "Di - Mi 14:00-19:00, Do - Fr 15:00-20:00, außer an gesetzl. Feiertagen"
+  "hours_text": "Di-Mi 14:00-19:00, Do-Fr 15:00-20:00, außer an gesetzl. Feiertagen"
  },
  {
   "slug": "villa-oppenheim",
@@ -1142,7 +1147,7 @@
  {
   "slug": "haus-der-jugend-koepenick",
   "title": "Haus der Jugend Köpenick",
-  "hours_text": "Mo 14:00-17:00, Di-Do 15:00-19:00, außer an gesetzl. Feiertagen Bitte unbedingt das ausgefüllte Leihformular mitbringen."
+  "hours_text": "Di-Do 15:00-19:00, außer an gesetzl. Feiertagen Bitte unbedingt das ausgefüllte Leihformular mitbringen."
  },
  {
   "slug": "jugendverkehrsschule-lichtenberg",
