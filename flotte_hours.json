@@ -282,7 +282,7 @@
  {
   "slug": "gemeinde-michendorf",
   "title": "Gemeinde Michendorf",
-  "hours_text": null
+  "hours_text": "Mo-Fr nur nach Vereinbarung Rad nur mit Eischränkung nutzbar."
  },
  {
   "slug": "waldhaus-blankenfelde",
@@ -542,7 +542,7 @@
  {
   "slug": "wohnform-langerwisch",
   "title": "Wohnform Langerwisch",
-  "hours_text": "Mo - So/Feiertag nach Vereinbarung Unbedingt rechtzeitig vor Abholung per E-Mail Kontakt aufnehmen!"
+  "hours_text": null
  },
  {
   "slug": "stadtteilzentrum-prenzlauer-berg",
@@ -587,7 +587,7 @@
  {
   "slug": "ev-kirchengemeinde-ruethnick",
   "title": "Ev. Kirchengemeinde Rüthnick",
-  "hours_text": null
+  "hours_text": "Mo - Sa 10:00-18:00, außer an gesetzl. Feiertagen, Ausnahmen nach Rücksprache möglich"
  },
  {
   "slug": "bund-besucherzentrum-lenzen",
