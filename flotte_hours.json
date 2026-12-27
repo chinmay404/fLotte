@@ -1,5 +1,10 @@
 [
  {
+  "slug": "nachbarschaftszentrum-schlange26",
+  "title": "Nachbarschaftszentrum Schlange26",
+  "hours_text": null
+ },
+ {
   "slug": "nabu-blumberger-muehle",
   "title": "NABU Blumberger Mühle",
   "hours_text": "Mo-So 9-16h in der Sommerzeit (April bis Okotber) bis 18h"
@@ -17,8 +22,7 @@
  {
   "slug": "dein-radius-fahrradladen-werkstatt",
   "title": "Dein Radius – Fahrradladen & Werkstatt",
-  "hours_text": null,
-  "error": "HTTP Error 500: Internal Server Error"
+  "hours_text": "Mo-Fr 9:00-18:00, außer an gesetzl. Feiertagen"
  },
  {
   "slug": "bio-frischemarkt-gruenschnabel",
